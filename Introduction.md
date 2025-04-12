@@ -91,6 +91,4 @@ SIR stands out as a comprehensive solution for server management, offering:
 - 📝 [Change Log](#)
 
 ---
-*SIR: Making server management simple and efficient since 2025* 🚀
-
-This introduction provides a comprehensive overview of the plugin while maintaining a professional yet engaging tone with emojis for visual appeal. Would you like me to expand on any particular section?
+*SIR: Making server management simple and efficient since 2020* 🚀
