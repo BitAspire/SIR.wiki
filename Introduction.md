@@ -1,5 +1,3 @@
-Here's a beautifully formatted introduction for the SIR plugin wiki:
-
 # 🤖 SIR - Simple In-game Receptionist
 
 ## 🌟 Overview
