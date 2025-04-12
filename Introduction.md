@@ -1,7 +1,7 @@
 # 🤖 SIR - Simple In-game Receptionist
 
 ## 🌟 Overview
-SIR (Simple In-game Receptionist) is a powerful and versatile Minecraft plugin designed to enhance server management and player interaction. With its modular architecture and extensive feature set, SIR provides server administrators with comprehensive tools for chat management, announcements, player notifications, and more.
+SIR is a powerful and versatile Minecraft plugin designed to enhance server management and player interaction. With its modular architecture and extensive feature set, SIR provides server administrators with comprehensive tools for chat management, announcements, player notifications, and more.
 
 ## ✨ Key Features
 - 📝 Advanced Chat Management System
@@ -21,11 +21,10 @@ SIR (Simple In-game Receptionist) is a powerful and versatile Minecraft plugin d
 
 ## 🔌 Supported Integrations
 ### 🛠️ Utility Plugins
-- ✅ ViaVersion
-- ✅ Vault
 - ✅ PlaceholderAPI
-- ✅ PacketEvents
+- ✅ Vault
 - ✅ InteractiveChat
+- ✅ ViaVersion
 
 ### 🔐 Authentication Plugins
 - ✅ UserLogin
@@ -85,10 +84,10 @@ SIR stands out as a comprehensive solution for server management, offering:
 
 ## 🔗 Quick Links
 - 📦 [Download Latest Version](#)
-- 📘 [Documentation](#)
+- 📘 [Documentation](https://github.com/CroaBeast/SIR/wiki/Introduction)
 - 💬 [Discord Support](https://discord.gg/s9YFGMrjyF)
-- 🐛 [Issue Tracker](#)
-- 📝 [Change Log](#)
+- 🐛 [Issue Tracker](https://github.com/CroaBeast/SIR/issues)
+- 📝 [Change Log](https://github.com/CroaBeast/SIR/commits/main)
 
 ---
 *SIR: Making server management simple and efficient since 2020* 🚀
