@@ -62,11 +62,16 @@ message: "<sc>Welcome</sc>"
 
 ### 1. Color Support
 ```yaml
-# Gradient
+# Simple Gradient
 message: "<g:#FF0000:#0000FF>Amazing Text</g>"
+
+# Multi-Color Gradient
+message: "<g:#FF0000>Amazing<g:#00FF00>Text<g:#0000FF>Here</g:#0000FF>"
+message: "<g:#FF0000>Amazi<g:#0AB07F>ng Text</g:#0000FF>"
 
 # Rainbow
 message: "<rainbow:50>Colorful Message</rainbow>"
+message: "<r:1>Colorful Message</r>"
 
 # Single Colors
 message: "{#00FF00}Green Text"
@@ -85,21 +90,87 @@ message: "&aColored Text"
 # Default (chat)
 message: "Hello there!"
 
-# Action Bar
-message: "[action_bar]Above hotbar message"
+# Action Bar (available prefixes)
+message: "[action_bar]Another action bar message"
+message: "[action-bar]Above hotbar message"
 
-# Title (with optional stay time)
-message: "[title:5]Big Message"
+# Title (available prefixes)
+message: "[title]Big Message"
+message: "[title:5]Message with 5 seconds stay time"
+message: "[TITLE]Case insensitive"
+message: "[Title:10]With custom duration"
 
 # JSON
 message: "[json]{\"text\":\"JSON formatted message\"}"
-
-# BossBar (predefined in bossbars.yml)
-message: "[bossbar:welcome]Welcome Message!"
-
-# Discord Webhook (predefined in webhooks.yml)
-message: "[webhook:announcements]Server Announcement!"
 ```
+
+#### BossBar Configuration (bossbars.yml)
+```yaml
+bossbars:
+  custom-bossbar:
+    progress-decrease: true    # Progress bar decreases over time
+    time: 5                   # Duration in seconds
+    messages:
+      interval: 0             # Interval between messages
+      lines:
+        - "&e&lMy custom bossbar message :o"
+    formats:
+      - "RED"                 # Bar color
+      - "SEGMENTED_12"        # Bar style
+      - "GREEN:SOLID"         # Combined color and style
+
+  bossbar-1:
+    messages:
+      lines:
+        - "&e&lMy custom bossbar message :o"
+        - "&cAnother great line"
+    time: 7                   # Duration in seconds
+    formats: "BLACK"          # Simple color format
+
+# Usage in any message:
+message: "[bossbar:custom-bossbar]Message with custom bossbar"
+```
+
+#### Discord Webhook Configuration (webhooks.yml)
+```yaml
+webhooks:
+  webhook-1:
+    enabled: false
+    url: 'YOUR_WEBHOOK_URL'
+    content: ''
+    username: 'CyberWorldReset'
+    avatar-url: 'https://example.com/avatar.png'
+    tts: false
+    embeds:
+      embed-1:
+        title: 'Come get some fresh resources!'
+        description: '{message}'
+        url: ''
+        footer:
+          text: 'ZeroToil Development'
+          icon-url: 'https://example.com/icon.png'
+        thumbnail-url: ''
+        image-url: ''
+        author:
+          name: 'Example Webhook'
+          url: 'https://example.com'
+          icon-url: 'https://example.com/icon.png'
+        fields: []
+        # Optional fields example:
+        #  field-1:
+        #    name: 'Subheading'
+        #    value: 'Message goes here'
+        #    inline: true
+
+  another-webhook: []  # Empty webhook configuration
+
+# Usage in any message:
+message: "[webhook:webhook-1]Message to send to Discord"
+```
+
+⚠️ **Important Notes**:
+- BossBar formats support all Minecraft color names and styles
+- Webhook URLs should be kept private and secure
 
 ### 3. Interactive Chat Components
 ```yaml
