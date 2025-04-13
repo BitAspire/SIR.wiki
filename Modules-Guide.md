@@ -1,5 +1,3 @@
-# 📚 SIR Modules Documentation
-
 ## 📋 Table of Contents
 1. Core Modules
    - Join & Quit System
