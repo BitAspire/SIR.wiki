@@ -1108,9 +1108,7 @@ chat-key:
   not-allowed: '<P> &cYou are not allowed to chat when you are vanished.'
 ```
 
-## Module Overview
-
-### Summary of Modules
+## Summary of Modules
 
 1. **🏆 Advancements Module**
    - Custom advancement notifications
@@ -1178,7 +1176,7 @@ chat-key:
      - Chat control for vanished players
      - Experimental features
 
-### Key Features Across All Modules
+## Key Features Across All Modules
 
 - **Extensive Customization**
   - Every module is highly configurable
