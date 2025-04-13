@@ -5,4 +5,4 @@
 
 ## 2. Module System
 * [Overview](https://github.com/CroaBeast/SIR/wiki/Modules-Overview)
-* [Documentation](https://github.com/CroaBeast/SIR/wiki/Modules-Guide)
+* [Guide](https://github.com/CroaBeast/SIR/wiki/Modules-Guide)
