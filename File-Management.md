@@ -1,4 +1,3 @@
-# 📁 SIR Configuration Guide - YAML Files
 *Powered by [Takion](https://github.com/CroaBeast/Takion) and [PrismaticAPI](https://github.com/CroaBeast/PrismaticAPI)*
 
 ## 📚 Basic Understanding
