@@ -1,5 +1,3 @@
-# 🧩 SIR Modules System
-
 ## 📚 Overview
 Modules in SIR represent core functionalities that can be enabled or disabled independently. Each module handles specific aspects of server management, from chat moderation to welcome messages. The modular architecture allows server administrators to customize their setup by activating only the features they need.
 
