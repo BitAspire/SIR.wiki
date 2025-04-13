@@ -13,10 +13,9 @@ SIR is a powerful and versatile Minecraft plugin designed to enhance server mana
 - 💬 Discord Integration
 
 ## 🔧 Technical Details
-- **Version**: 4.0-2025.SS23
 - **API Version**: 1.13+
 - **Author**: CroaBeast
-- **Required Dependency**: Takion
+- **Required Dependency**: [Takion](https://github.com/CroaBeast/Takion)
 - **Language**: Java
 
 ## 🔌 Supported Integrations
