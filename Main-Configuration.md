@@ -122,8 +122,6 @@ values:
 
 ## 🔗 Useful Links
 - [Unicode Character List](https://coolsymbol.com)
-- [Color Code Guide](https://minecraft.fandom.com/wiki/Formatting_codes)
-- [SIR Documentation](#)
 
 ## ⚠️ Best Practices
 1. Keep updater enabled for security and feature updates
@@ -131,5 +129,3 @@ values:
 3. Back up your configuration before making changes
 4. Use explicit permissions for better control
 5. Monitor console output during configuration changes
-
-Would you like me to expand on any of these sections or add more examples?
