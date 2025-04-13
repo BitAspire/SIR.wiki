@@ -71,10 +71,9 @@ Edit `modules.yml` directly and reload the plugin with `/sir reload`
 ### 2. GUI Interface
 Use `/sir modules` to access the visual module manager
 
-<div align="center">
-    <img src="https://i.imgur.com/chKPbhy.gif" alt="SIR Module Management Interface"> 
-    <br> <em>The GUI provides an easy way to toggle modules without editing configuration files</em> 
-</div>
+![ezgif-4c7b2d7b646943](https://github.com/user-attachments/assets/9568a04e-39ed-4d36-bd43-37e25872f2c3)
+
+_The GUI provides an easy way to toggle modules without editing configuration files_
 
 #### Using the GUI:
 1. Type `/sir modules` to open the interface
