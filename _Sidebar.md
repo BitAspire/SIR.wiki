@@ -10,3 +10,5 @@
 ## 3. Command System
 * [Overview](https://github.com/CroaBeast/SIR/wiki/Commands-Overview)
 * [Guide](https://github.com/CroaBeast/SIR/wiki/Commands-Guide)
+
+SIR by CroaBeast.
