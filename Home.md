@@ -3,12 +3,12 @@
 Welcome to the knowledge base for **SIR – Simple In-game Receptionist**. This wiki covers installation, configuration, modules, integrations, and day-to-day operations so you can unlock the full power of the plugin without diving into Java code.
 
 ## Quick Navigation
-- [Getting Started](Getting-Started.md)
-- [Module Reference](Module-Reference.md)
-- [Integrations](Integrations.md)
-- [Chat Channels Deep Dive](Chat-Channels.md)
-- [Formatting Toolkit](Formatting-Toolkit.md)
-- [Command Reference](Command-Reference.md)
+- [Getting Started](Getting-Started)
+- [Module Reference](Module-Reference)
+- [Integrations](Integrations)
+- [Chat Channels Deep Dive](Chat-Channels)
+- [Formatting Toolkit](Formatting-Toolkit)
+- [Command Reference](Command-Reference)
 
 ## What You Get with SIR
 - **Conversation control:** Curate announcements, chat channels, private messaging, and moderation from modular YAML files.
