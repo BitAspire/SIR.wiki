@@ -214,4 +214,4 @@ variables:
 ## 🔗 Related Links
 - [Takion Documentation](https://github.com/CroaBeast/Takion)
 - [PrismaticAPI](https://github.com/CroaBeast/PrismaticAPI)
-- [Pattern Documentation](https://github.com/CroaBeast/Takion/blob/main/src/main/java/me/croabeast/takion/message/chat/ChatComponent.java)
+- [Pattern Documentation](https://github.com/CroaBeast/Takion/tree/main/core/src/main/java/me/croabeast/takion/chat)
