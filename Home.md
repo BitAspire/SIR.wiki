@@ -11,17 +11,17 @@ Welcome to the knowledge base for **SIR – Simple In-game Receptionist**. This 
 - [Command Reference](Command-Reference)
 
 ## What You Get with SIR
-- **Conversation control:** Curate announcements, chat channels, private messaging, and moderation from modular YAML files.
-- **Player experience tooling:** Tailor first-join flows, MOTDs, spawn handling, and advancement rewards to guide players through your server.
+- **Conversation control:** Curate announcements, chat channels, private messaging, custom commands, and moderation from modular YAML files.
+- **Player experience tooling:** Tailor first-join flows, MOTDs, spawn handling, scoreboards, and advancement rewards to guide players through your server.
 - **Cross-platform sync:** Bridge chat, join events, and advancements with Discord while respecting login and vanish plugins.
 - **Takion runtime included:** Scheduling, gradients, animated boss bars, and updater utilities arrive bundled inside the plugin jar.
 - **Administrator insights:** Automated update checks, coloured console output, and bStats metrics provide visibility into the server state.
 
 ## Server Compatibility Snapshot
-- **Minecraft:** Spigot, Paper, and Folia derivatives targeting API 1.13 or newer (Folia flag is enabled in the plugin manifest).
-- **Java:** Built with Maven for Java 8 bytecode, tested on modern LTS runtimes.
+- **Minecraft:** Spigot, Paper, and Folia derivatives targeting API 1.13 or newer (Folia flag is enabled in the plugin manifest). The `/sir modules` and `/sir commands` GUIs require 1.14 or newer.
+- **Java:** Built with Gradle for Java 8 bytecode, tested on modern LTS runtimes.
 - **Permissions:** Vault-backed chat adapter with graceful fallback when no provider is installed.
-- **Placeholders:** Dedicated PlaceholderAPI expansion ensures all text channels, announcements, and Discord templates can access server placeholders.
+- **Placeholders:** PlaceholderAPI is an optional softdepend. Modules and command providers register expansions (including tags, emojis, color, chat-settings, and custom commands).
 
 ## Documentation Philosophy
 Every page in this wiki focuses on:
@@ -33,6 +33,6 @@ You will not need to reference Java classes or recompile the plugin—everything
 
 ## Community & Support
 - **Discord:** [discord.gg/s9YFGMrjyF](https://discord.gg/s9YFGMrjyF)
-- **Issue Tracker:** [github.com/CroaBeast/SIR/issues](https://github.com/CroaBeast/SIR/issues)
+- **Issue Tracker:** [github.com/BitAspire/SIR/issues](https://github.com/BitAspire/SIR/issues)
 
 Have a suggestion? Open a ticket or chat with the community—contributions keep the ecosystem thriving.
