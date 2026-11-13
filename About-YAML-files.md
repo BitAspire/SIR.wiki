@@ -96,8 +96,7 @@ message: "[action-bar]Above hotbar message"
 # Title (available prefixes)
 message: "[title]Big Message"
 message: "[title:5]Message with 5 seconds stay time"
-message: "[TITLE]Case insensitive"
-message: "[Title:10]With custom duration"
+message: "[TITLE]Server Announcement"
 
 # JSON
 message: "[json]{\"text\":\"JSON formatted message\"}"
@@ -112,7 +111,7 @@ bossbars:
     messages:
       interval: 0             # Interval between messages
       lines:
-        - "&e&lMy custom bossbar message :o"
+        - "&e&lWelcome to the server."
     formats:
       - "RED"                 # Bar color
       - "SEGMENTED_12"        # Bar style
@@ -121,8 +120,8 @@ bossbars:
   bossbar-1:
     messages:
       lines:
-        - "&e&lMy custom bossbar message :o"
-        - "&cAnother great line"
+        - "&e&lWelcome to the server."
+        - "&cEnjoy your stay."
     time: 7                   # Duration in seconds
     formats: "BLACK"          # Simple color format
 
@@ -135,25 +134,25 @@ message: "[bossbar:custom-bossbar]Message with custom bossbar"
 webhooks:
   webhook-1:
     enabled: false
-    url: 'YOUR_WEBHOOK_URL'
+    url: 'https://discord.com/api/webhooks/WEBHOOK_ID/WEBHOOK_TOKEN'
     content: ''
-    username: 'CyberWorldReset'
-    avatar-url: 'https://example.com/avatar.png'
+    username: 'SIR Notifications'
+    avatar-url: ''
     tts: false
     embeds:
       embed-1:
-        title: 'Come get some fresh resources!'
+        title: 'SIR Notification'
         description: '{message}'
         url: ''
         footer:
-          text: 'ZeroToil Development'
-          icon-url: 'https://example.com/icon.png'
+          text: 'BitAspire'
+          icon-url: ''
         thumbnail-url: ''
         image-url: ''
         author:
-          name: 'Example Webhook'
-          url: 'https://example.com'
-          icon-url: 'https://example.com/icon.png'
+          name: 'SIR Webhook'
+          url: 'https://wiki.bitaspire.com/en/docs/sir'
+          icon-url: ''
         fields: []
         # Optional fields example:
         #  field-1:
@@ -168,7 +167,7 @@ message: "[webhook:webhook-1]Message to send to Discord"
 ```
 
 ⚠️ **Important Notes**:
-- BossBar formats support all Minecraft color names and styles
+- BossBar `formats` accept `COLOR`, `STYLE`, or `COLOR:STYLE`. Colors: `BLUE`, `GREEN`, `PINK`, `PURPLE`, `RED`, `WHITE`, `YELLOW`, `BLACK`. Styles: `SOLID`, `SEGMENTED_6`, `SEGMENTED_10`, `SEGMENTED_12`, `SEGMENTED_20`.
 - Webhook URLs should be kept private and secure
 
 ### 3. Interactive Chat Components
@@ -187,26 +186,26 @@ message: "<hover:\"Line 1<n>Line 2\">Hover for more</text>"
 ```
 
 ## 🎮 Player Variables
-Available in player-related messages (case-insensitive):
+Available in player-related messages. Aliases are the exact keys listed below:
 ```yaml
 message: "Welcome {PLAYER}!"
 variables:
-  - {player}      # Player name
-  - {displayName} # Display name
-  - {uuid}        # Player UUID
-  - {world}       # Current world
-  - {gamemode}    # Player gamemode
-  - {x}          # X coordinate
-  - {y}          # Y coordinate
-  - {z}          # Z coordinate
-  - {yaw}        # Player yaw
-  - {pitch}      # Player pitch
+  - {player}      # Player name ({PLAYER})
+  - {displayName} # Display name ({display-name}, {DISPLAYNAME}, {DISPLAY_NAME}, {playerDisplayName})
+  - {uuid}        # Player UUID ({UUID}, {playerUUID})
+  - {world}       # Current world ({WORLD}, {playerWorld})
+  - {gameMode}    # Player gamemode ({game-mode}, {GAMEMODE}, {GAME_MODE}, {playerGameMode})
+  - {x}          # X coordinate ({X}, {playerX})
+  - {y}          # Y coordinate ({Y}, {playerY})
+  - {z}          # Z coordinate ({Z}, {playerZ})
+  - {yaw}        # Player yaw ({YAW}, {playerYaw})
+  - {pitch}      # Player pitch ({PITCH}, {playerPitch})
   - {prefix}     # Player prefix
   - {suffix}     # Player suffix
 ```
 
 ## ⚠️ Important Notes
-1. All text patterns are case-insensitive for convenience
+1. Player placeholders use the names and aliases listed above; `{prefix}` and `{suffix}` are only those exact keys
 2. Multiple message types can be combined in a single message
 3. Color formatting is provided by PrismaticAPI
 4. Advanced functionality (webhooks, interactive chat) is powered by Takion
